@@ -48,3 +48,26 @@ footer {
   text-align: center;
   padding: 20px;
 }
+
+@media (max-width:768px) {
+    .container {
+        width: 100%;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .left {
+        background-color: #90ee90;
+        width: 100%;
+    }
+    main {
+        background-color: blueviolet;
+    }
+    .right {
+        background-color: violet;
+        width: 100%;
+
+    }
+}
